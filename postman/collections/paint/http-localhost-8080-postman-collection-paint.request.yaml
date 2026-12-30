@@ -1,0 +1,50 @@
+$kind: http-request
+name: http://localhost:8080/postman-collection/paint
+description: ""
+url: http://localhost:8080/postman-collection/paint?paintBrand=Asian Paints&paintName=Royale Shyne&paintPrice=2300&paintColor=Royal Blue&paintType=Interior&paintQuantity=10&paintFinish=Matte&manufactureName=Asian Paints Ltd&manufacturingYear=2026&expiryDate=2029-12-31
+method: GET
+headers:
+  xworkz: Bangalore
+  paintCompany: Asian Paints
+queryParams:
+  - key: paintBrand
+    value: Asian Paints
+    disabled: false
+    description: ""
+  - key: paintName
+    value: Royale Shyne
+    disabled: false
+    description: ""
+  - key: paintPrice
+    value: "2300"
+    disabled: false
+    description: ""
+  - key: paintColor
+    value: Royal Blue
+    disabled: false
+    description: ""
+  - key: paintType
+    value: Interior
+    disabled: false
+    description: ""
+  - key: paintQuantity
+    value: "10"
+    disabled: false
+    description: ""
+  - key: paintFinish
+    value: Matte
+    disabled: false
+    description: ""
+  - key: manufactureName
+    value: Asian Paints Ltd
+    disabled: false
+    description: ""
+  - key: manufacturingYear
+    value: "2026"
+    disabled: false
+    description: ""
+  - key: expiryDate
+    value: 2029-12-31
+    disabled: false
+    description: ""
+order: 1000

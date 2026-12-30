@@ -1,0 +1,50 @@
+$kind: http-request
+name: http://localhost:8080/postman-collection/tv
+description: ""
+url: http://localhost:8080/postman-collection/tv?tvBrand=samsung&tvModel=crystal UHD&tvPrice=45000&screenSize=55&resolution=4k UHD&tvColor=black&customerName=Abhi&customerAge=20&customerEmail=abhi@gmail.com&warrantyYears=2
+method: GET
+headers:
+  xworkz: bengaluru
+  samsung: tv Company
+queryParams:
+  - key: tvBrand
+    value: samsung
+    disabled: false
+    description: ""
+  - key: tvModel
+    value: crystal UHD
+    disabled: false
+    description: ""
+  - key: tvPrice
+    value: "45000"
+    disabled: false
+    description: ""
+  - key: screenSize
+    value: "55"
+    disabled: false
+    description: ""
+  - key: resolution
+    value: 4k UHD
+    disabled: false
+    description: ""
+  - key: tvColor
+    value: black
+    disabled: false
+    description: ""
+  - key: customerName
+    value: Abhi
+    disabled: false
+    description: ""
+  - key: customerAge
+    value: "20"
+    disabled: false
+    description: ""
+  - key: customerEmail
+    value: abhi@gmail.com
+    disabled: false
+    description: ""
+  - key: warrantyYears
+    value: "2"
+    disabled: false
+    description: ""
+order: 1000

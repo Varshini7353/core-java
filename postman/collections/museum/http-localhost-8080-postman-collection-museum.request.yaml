@@ -1,0 +1,50 @@
+$kind: http-request
+name: http://localhost:8080/postman-collection/museum
+description: ""
+url: http://localhost:8080/postman-collection/museum?museumId=310&museumName=Government Museum&museumLocation=Bangalore&museumType=Historical&ticketPrice=100&visitorName=Hamsa&visitorAge=22&openingTime=10:00 AM&closingTime=5:00 PM&guideAvailable=yes
+method: GET
+headers:
+  xworkz: Bangalore
+  museum-department: Archaeology Department
+queryParams:
+  - key: museumId
+    value: "310"
+    disabled: false
+    description: ""
+  - key: museumName
+    value: Government Museum
+    disabled: false
+    description: ""
+  - key: museumLocation
+    value: Bangalore
+    disabled: false
+    description: ""
+  - key: museumType
+    value: Historical
+    disabled: false
+    description: ""
+  - key: ticketPrice
+    value: "100"
+    disabled: false
+    description: ""
+  - key: visitorName
+    value: Hamsa
+    disabled: false
+    description: ""
+  - key: visitorAge
+    value: "22"
+    disabled: false
+    description: ""
+  - key: openingTime
+    value: 10:00 AM
+    disabled: false
+    description: ""
+  - key: closingTime
+    value: 5:00 PM
+    disabled: false
+    description: ""
+  - key: guideAvailable
+    value: yes
+    disabled: false
+    description: ""
+order: 1000

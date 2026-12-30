@@ -1,0 +1,50 @@
+$kind: http-request
+name: http://localhost:8080/postman-collection/factory
+description: ""
+url: http://localhost:8080/postman-collection/factory?factoryName=Tata Motors&factoryLocation=Bangalore&factoryOwner=Ratan Tata&factoryType=Automobile&employeeCount=500&factoryArea=25000&productName=Cars&productionCapacity=1000&establishmentYear=1995&factoryLicense=KA12345
+method: GET
+headers:
+  xworkz: Karnataka
+  factoryCompany: Tata Motors
+queryParams:
+  - key: factoryName
+    value: Tata Motors
+    disabled: false
+    description: ""
+  - key: factoryLocation
+    value: Bangalore
+    disabled: false
+    description: ""
+  - key: factoryOwner
+    value: Ratan Tata
+    disabled: false
+    description: ""
+  - key: factoryType
+    value: Automobile
+    disabled: false
+    description: ""
+  - key: employeeCount
+    value: "500"
+    disabled: false
+    description: ""
+  - key: factoryArea
+    value: "25000"
+    disabled: false
+    description: ""
+  - key: productName
+    value: Cars
+    disabled: false
+    description: ""
+  - key: productionCapacity
+    value: "1000"
+    disabled: false
+    description: ""
+  - key: establishmentYear
+    value: "1995"
+    disabled: false
+    description: ""
+  - key: factoryLicense
+    value: KA12345
+    disabled: false
+    description: ""
+order: 1000

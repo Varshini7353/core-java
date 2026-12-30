@@ -1,0 +1,50 @@
+$kind: http-request
+name: http://localhost:8080/postman-collection/land
+description: ""
+url: http://localhost:8080/postman-collection/land?landOwnerName=Sreeram&landLocation=Tumkur&landArea=30&landPrice=2500000&landType=Agricultural&surveyNumber=125&villageName=Madhugiri&districtName=Tumkur&landRegistrationDate=2026-11-10&landStatus=Available
+method: GET
+headers:
+  xworkz: karnataka
+  landDepartment: Revnue Department
+queryParams:
+  - key: landOwnerName
+    value: Sreeram
+    disabled: false
+    description: ""
+  - key: landLocation
+    value: Tumkur
+    disabled: false
+    description: ""
+  - key: landArea
+    value: "30"
+    disabled: false
+    description: ""
+  - key: landPrice
+    value: "2500000"
+    disabled: false
+    description: ""
+  - key: landType
+    value: Agricultural
+    disabled: false
+    description: ""
+  - key: surveyNumber
+    value: "125"
+    disabled: false
+    description: ""
+  - key: villageName
+    value: Madhugiri
+    disabled: false
+    description: ""
+  - key: districtName
+    value: Tumkur
+    disabled: false
+    description: ""
+  - key: landRegistrationDate
+    value: 2026-11-10
+    disabled: false
+    description: ""
+  - key: landStatus
+    value: Available
+    disabled: false
+    description: ""
+order: 1000

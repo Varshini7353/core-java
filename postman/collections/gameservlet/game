@@ -1,0 +1,50 @@
+$kind: http-request
+name: http://localhost:8080/postman-collection/game
+description: ""
+url: http://localhost:8080/postman-collection/game?gameName=Cricket&gameType=Outdoor&gameCategory=Sports&gamePrize=1500&playerName=Virat Kohli&playerAge=32&teamName=RCB&gameDuration=120 mins&gameLocation=Bangalore&gameLevel=Advance
+method: GET
+headers:
+  location: Bangalore
+  company: EA Sports
+queryParams:
+  - key: gameName
+    value: Cricket
+    disabled: false
+    description: ""
+  - key: gameType
+    value: Outdoor
+    disabled: false
+    description: ""
+  - key: gameCategory
+    value: Sports
+    disabled: false
+    description: ""
+  - key: gamePrize
+    value: "1500"
+    disabled: false
+    description: ""
+  - key: playerName
+    value: Virat Kohli
+    disabled: false
+    description: ""
+  - key: playerAge
+    value: "32"
+    disabled: false
+    description: ""
+  - key: teamName
+    value: RCB
+    disabled: false
+    description: ""
+  - key: gameDuration
+    value: 120 mins
+    disabled: false
+    description: ""
+  - key: gameLocation
+    value: Bangalore
+    disabled: false
+    description: ""
+  - key: gameLevel
+    value: Advance
+    disabled: false
+    description: ""
+order: 1000

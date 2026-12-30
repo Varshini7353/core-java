@@ -1,0 +1,50 @@
+$kind: http-request
+name: http://localhost:8080/postman-collection/water
+description: ""
+url: http://localhost:8080/postman-collection/water?serviceId=201&customerName=Harsha&vehicleNumber=KA06AB1234&vehicleType=Car&washType=Premium Wash&waterUsage=50&servicePrice=800&washDate=2026-12-10&employeeName=Rahul&paymentStatus=Paid
+method: GET
+headers:
+  xworkz: Bangalore
+  water-wash-company: AquaClean
+queryParams:
+  - key: serviceId
+    value: "201"
+    disabled: false
+    description: ""
+  - key: customerName
+    value: Harsha
+    disabled: false
+    description: ""
+  - key: vehicleNumber
+    value: KA06AB1234
+    disabled: false
+    description: ""
+  - key: vehicleType
+    value: Car
+    disabled: false
+    description: ""
+  - key: washType
+    value: Premium Wash
+    disabled: false
+    description: ""
+  - key: waterUsage
+    value: "50"
+    disabled: false
+    description: ""
+  - key: servicePrice
+    value: "800"
+    disabled: false
+    description: ""
+  - key: washDate
+    value: 2026-12-10
+    disabled: false
+    description: ""
+  - key: employeeName
+    value: Rahul
+    disabled: false
+    description: ""
+  - key: paymentStatus
+    value: Paid
+    disabled: false
+    description: ""
+order: 1000

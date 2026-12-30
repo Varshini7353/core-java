@@ -1,0 +1,50 @@
+$kind: http-request
+name: http://localhost:8080/postman-collection/saloon
+description: ""
+url: http://localhost:8080/postman-collection/saloon?saloonName=aaaa&customerName=varsha&price=200&address=Madhugiri&ownerName=Roopa&haircutName=wolf&customerAge=21&customerEmail=varsha@gmail.com&customerMobileNo=87654678765&serviceName=hairspa
+method: GET
+headers:
+  xworkz: rajajinagar
+  jspiders: btm layout
+queryParams:
+  - key: saloonName
+    value: aaaa
+    disabled: false
+    description: ""
+  - key: customerName
+    value: varsha
+    disabled: false
+    description: ""
+  - key: price
+    value: "200"
+    disabled: false
+    description: ""
+  - key: address
+    value: Madhugiri
+    disabled: false
+    description: ""
+  - key: ownerName
+    value: Roopa
+    disabled: false
+    description: ""
+  - key: haircutName
+    value: wolf
+    disabled: false
+    description: ""
+  - key: customerAge
+    value: "21"
+    disabled: false
+    description: ""
+  - key: customerEmail
+    value: varsha@gmail.com
+    disabled: false
+    description: ""
+  - key: customerMobileNo
+    value: "87654678765"
+    disabled: false
+    description: ""
+  - key: serviceName
+    value: hairspa
+    disabled: false
+    description: ""
+order: 1000

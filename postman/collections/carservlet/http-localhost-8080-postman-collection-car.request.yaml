@@ -1,0 +1,50 @@
+$kind: http-request
+name: http://localhost:8080/postman-collection/car
+description: ""
+url: http://localhost:8080/postman-collection/car?partId=101&partName=Brake Pad&partCategory=Braking System&carBrand=Hyundai&carModel=Creta&partPrice=3500&partQuantity=5&manufacturerName=Bosch&partWarranty=2 Years&partAvailability=Available
+method: GET
+headers:
+  xworkz: Bangalore
+  spare-part-company: Bosch
+queryParams:
+  - key: partId
+    value: "101"
+    disabled: false
+    description: ""
+  - key: partName
+    value: Brake Pad
+    disabled: false
+    description: ""
+  - key: partCategory
+    value: Braking System
+    disabled: false
+    description: ""
+  - key: carBrand
+    value: Hyundai
+    disabled: false
+    description: ""
+  - key: carModel
+    value: Creta
+    disabled: false
+    description: ""
+  - key: partPrice
+    value: "3500"
+    disabled: false
+    description: ""
+  - key: partQuantity
+    value: "5"
+    disabled: false
+    description: ""
+  - key: manufacturerName
+    value: Bosch
+    disabled: false
+    description: ""
+  - key: partWarranty
+    value: 2 Years
+    disabled: false
+    description: ""
+  - key: partAvailability
+    value: Available
+    disabled: false
+    description: ""
+order: 1000

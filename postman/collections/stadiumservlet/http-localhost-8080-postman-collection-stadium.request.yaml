@@ -1,0 +1,50 @@
+$kind: http-request
+name: http://localhost:8080/postman-collection/stadium
+description: ""
+url: http://localhost:8080/postman-collection/stadium?stadiumName=M ChinnaSwamy&stadiumLocation=Bangalore&stadiumCapacity=4000&matchName=IPL&teamName=RCB&ticketPrice=2500&playerName=Virat Kohli &stadiumType=Cricket&matchDate=03-02-2026&totalGates=10
+method: GET
+headers:
+  xworkz: Karnataka
+  stadiumOwner: KSCA
+queryParams:
+  - key: stadiumName
+    value: M ChinnaSwamy
+    disabled: false
+    description: ""
+  - key: stadiumLocation
+    value: Bangalore
+    disabled: false
+    description: ""
+  - key: stadiumCapacity
+    value: "4000"
+    disabled: false
+    description: ""
+  - key: matchName
+    value: IPL
+    disabled: false
+    description: ""
+  - key: teamName
+    value: RCB
+    disabled: false
+    description: ""
+  - key: ticketPrice
+    value: "2500"
+    disabled: false
+    description: ""
+  - key: playerName
+    value: "Virat Kohli "
+    disabled: false
+    description: ""
+  - key: stadiumType
+    value: Cricket
+    disabled: false
+    description: ""
+  - key: matchDate
+    value: 03-02-2026
+    disabled: false
+    description: ""
+  - key: totalGates
+    value: "10"
+    disabled: false
+    description: ""
+order: 1000
