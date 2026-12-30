@@ -1,24 +1,38 @@
-class BankAccount{
-long AccNo;
-String Name;
-int Balance;
-String Branch;
-String Adress;
-long IFSC;
-public static void main(String [] args){
-BankAccount Account=new BankAccount();
+class BankAccount {
 
-Account.AccNo=123456789L;
-Account.Name="Varshini";
-Account.Branch="HDFC";
-Account.Adress="Tumkur";
-Account.IFSC=3456789990997L;
-System.out.println("The account detalis are:");
-System.out.println("Account number:"+Account.AccNo);
-System.out.println("Name:"+Account.Name);
-System.out.println("Branch:"+Account.Branch);
-System.out.println("Adress:"+Account.Adress);
-System.out.println("IFSC:"+Account.IFSC);
+    public BankAccount(){
+		System.out.println("BankAccount cons invoked");
+	}
+	
+	double balance;
+	public double getBalance(){
+		return balance;
+	}
+	
+	public void credit(double amount){
+		System.out.println("Credit intiated");
+		if(amount>0)
+			balance=balance+amount;
+		else
+			System.out.println("invalid amount");
+			System.out.println("Credit successfull");
+	}
+	
+	public void debit(double amount){
+		System.out.println("debit intiated");
+		if(amount<=balance)
+			balance=balance-amount;
+		else
+			System.out.println("insufficient balance");
+			System.out.println("debit successfull");
+	}
+	
+	public void transfer(BankAccount receipientAccount,double amount){
+		System.out.println("");
+		System.out.println("Transfer intiated");
+		this.debit(amount);
+		receipientAccount.credit(amount);
+		System.out.println("transfer successfull");
+	}
 }
-}
-
+	
