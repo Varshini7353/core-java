@@ -1,13 +1,14 @@
 class XworkzRunner{
 	
-	public static void main(String []args){
+	public static void main(String []aaa){
 		
-		System.out.println("Main started");
+		Institution xworkz=new Institution();
+		xworkz.Training();
+		xworkz.getInstitutionDetails();
 		
-		Institution course=new Institution();
-		
-		course.learn();
-		course.getCoursefeeDetails();
-		System.out.println("Main ended");
+		System.out.println("-------------------------------");
+		Institution  xworkz1=new Xworkz();
+		xworkz1.Training();
+		xworkz1.getInstitutionDetails();
 	}
 }

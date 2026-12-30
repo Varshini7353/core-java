@@ -1,10 +1,8 @@
-class Xworkz{
-	
-	public Xworkz(){
-		System.out.println("Xworkz cons started");
-	}
-	
-	public void learn(){
-		System.out.println("Learn the java");
-	}
+class Xworkz extends Institution{
+		
+@Override
+	public void getInstitutionDetails(){
+		System.out.println("Xworkz is located in Bhasham circle");
 }
+}	
+		

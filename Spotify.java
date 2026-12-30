@@ -1,10 +1,8 @@
-class Spotify{
+class Spotify extends Application{
 	
-	public Spotify(){
-		System.out.println("Spotify cons started");
-	}
-	
-	public void music(){
-		System.out.println("Music get started");
+	@Override
+	public int getPremium(){
+		System.out.println("Album");
+		return 800;
 	}
 }

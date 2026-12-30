@@ -1,10 +1,14 @@
-class Application extends Spotify{
+class Application{
 	
-	public  Application(){
-		System.out.println("Application cons started");
+	public String streaming(){
+	System.out.println("Bad Bunny");
+	return "Stream";
 	}
 	
-	public void getSpotifyPremium(){
-		System.out.println("Spotify premium started");
+	public int getPremium(){
+		System.out.println("Music");
+		return 500;
 	}
 }
+
+	

@@ -1,12 +1,10 @@
-class Institution extends Xworkz{
+class Institution {
 	
-	public Institution(){
-		System.out.println("Institution cons started");
+	public void Training(){
+		System.out.println("The Training starts from August 1");
 	}
-	
-	public void getCoursefeeDetails(){
-		System.out.println("The fees is Rs:20000");
 		
-	}
+	public void getInstitutionDetails(){
+		System.out.println("Xworkz is java training institue");
 }
-
+}
